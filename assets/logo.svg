@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="ARA 1005 Forest Monitor logo">
+  <rect width="256" height="256" rx="52" fill="#0a140d"/>
+  <rect x="78" y="34" width="100" height="52" rx="14" fill="rgba(163,230,53,0.18)" stroke="#a3e635" stroke-width="7"/>
+  <circle cx="128" cy="60" r="11" fill="#a3e635"/>
+  <path d="M92 86 L74 196 M164 86 L182 196 M128 86 L128 196" stroke="#65a30d" stroke-width="9" stroke-linecap="round"/>
+  <path d="M84 140 L172 140 M78 172 L178 172" stroke="#3f6212" stroke-width="7" stroke-linecap="round"/>
+  <path d="M28 214 Q64 192 96 210 T164 210 T228 206" fill="none" stroke="#a3e635" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="196" cy="52" r="9" fill="#fb923c"/>
+</svg>
